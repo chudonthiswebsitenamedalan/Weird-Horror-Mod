@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,snow=true": {
+      "model": "weirdhorror:block/rabbit_footprint"
+    },
+    "facing=north,snow=false": {
+      "model": "weirdhorror:block/rabbit_footprint"
+    },
+    "facing=east,snow=true": {
+      "model": "weirdhorror:block/rabbit_footprint",
+      "y": 90
+    },
+    "facing=east,snow=false": {
+      "model": "weirdhorror:block/rabbit_footprint",
+      "y": 90
+    },
+    "facing=south,snow=true": {
+      "model": "weirdhorror:block/rabbit_footprint",
+      "y": 180
+    },
+    "facing=south,snow=false": {
+      "model": "weirdhorror:block/rabbit_footprint",
+      "y": 180
+    },
+    "facing=west,snow=true": {
+      "model": "weirdhorror:block/rabbit_footprint",
+      "y": 270
+    },
+    "facing=west,snow=false": {
+      "model": "weirdhorror:block/rabbit_footprint",
+      "y": 270
+    }
+  }
+}

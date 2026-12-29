@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "weirdhorror:block/heart_of_mr_rabbit"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "itemGroup.weirdhorror": "Weird Horror",
+  "entity.weirdhorror.mr_rabbit": "Mr.Rabbit",
+  "entity.weirdhorror.killer_mushroom": "Killer Mushroom",
+  "entity.weirdhorror.snow_worm": "Snow Worm",
+  "item.weirdhorror.mr_rabbit_spawn_egg": "Mr.Rabbit Spawn Egg",
+  "item.weirdhorror.killer_mushroom_spawn_egg": "Killer Mushroom Spawn Egg",
+  "item.weirdhorror.snow_worm_spawn_egg": "Snow Worm Spawn Egg",
+  "item.weirdhorror.weird_note": "Strange Note",
+  "block.weirdhorror.heart_of_mr_rabbit": "The Heart Of Mr.Rabbit",
+  "block.weirdhorror.rabbit_footprint": "Rabbit Footprint",
+  "block.weirdhorror.worm_track": "Worm Track",
+  "note.weirdhorror.1": "He stands very far away.\n\nI think he is being polite.",
+  "note.weirdhorror.2": "I hit him with a sword.\n\nHe did not even notice.",
+  "note.weirdhorror.3": "Doors. He does not like doors.",
+  "note.weirdhorror.4": "Something keeps him alive.\n\nIt is not in the sky.",
+  "note.weirdhorror.5": "I can hear it beating under the ground.",
+  "message.weirdhorror.caught": "DONT FIND THE OBJECT UNDERGROUND",
+  "message.weirdhorror.defeated": "The heart stops beating. Mr.Rabbit is dying..."
+}
